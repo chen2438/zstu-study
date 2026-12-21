@@ -50,6 +50,12 @@ All resources in this project are open access or shared resources. If any copyri
 
 Finally, we are happy to see any achievements and benefits brought by the use of these resources, but we are not responsible for any results that may be brought by the use of these resources. Users should remain diligent and cautious when using these resources to achieve the best learning effect.
 
+## 许可证
+
+自本次变更起，仓库维护者有权按新协议发布的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](./LICENSE)。该协议不向 Anthropic 等第 2 条列明的主体授予使用权。
+
+此前按 [GPL-3.0](./LICENSES/GPL-3.0.txt) 发布的版本仍可按原协议使用。未经权利人同意换证的既有贡献、第三方资料及另有许可声明的文件，继续遵循各自原有的授权条件。
+
 ## 贡献者
 
 <a href="https://github.com/chen2438/zstu-study/graphs/contributors">
