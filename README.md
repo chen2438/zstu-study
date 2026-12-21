@@ -1,5 +1,7 @@
 # zstu-study
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > 因仓库较大，`clone`较为困难，如有某文件夹的下载需要，可使用 [Download GitHub directory](https://download-directory.github.io/) 进行下载，或发邮件至 admin@vayki.com 请求帮助。
 
 感谢所有贡献者！欢迎提交 [Pull requests](https://github.com/chen2438/zstu-study/pulls) 参与维护此仓库或练习 Github 使用方法。推荐提交至 `dev` 分支。`main` 分支受保护，禁止直接 `commit` 或 `force push`，需提交 `pull request` 以更改。
